@@ -106,6 +106,28 @@ Features:
 - **Expense report and visualization**
 <br>
 <hr style="height:3px; border:none; background-color:#333;">
+<p>
+**Case Study Sample**
+  <a href="https://raw.githubusercontent.com/zachlindop/github-images/main/certifications/Case_Study_Page_1.png" target="_blank">
+    <img src="https://raw.githubusercontent.com/zachlindop/github-images/main/certifications/Case_Study_Page_1.png" width="48%">
+  </a>
+
+  <a href="https://raw.githubusercontent.com/zachlindop/github-images/main/certifications/Case_Study_Page_2.png" target="_blank">
+    <img src="https://raw.githubusercontent.com/zachlindop/github-images/main/certifications/Case_Study_Page_2.png" width="48%">
+  </a>
+</p>
+
+<p>
+  <a href="https://raw.githubusercontent.com/zachlindop/github-images/main/certifications/Case_Study_Page_3.png" target="_blank">
+    <img src="https://raw.githubusercontent.com/zachlindop/github-images/main/certifications/Case_Study_Page_3.png" width="48%">
+  </a>
+
+  <a href="https://raw.githubusercontent.com/zachlindop/github-images/main/certifications/Case_Study_Page_4.png" target="_blank">
+    <img src="https://raw.githubusercontent.com/zachlindop/github-images/main/certifications/Case_Study_Page_4.png" width="48%">
+  </a>
+</p>
+
+<hr style="height:3px; border:none; background-color:#333;">
 **User Story Work Sample**
 
 <p>
