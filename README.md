@@ -353,6 +353,10 @@ Features:
 <br>
 ![My Certification](https://raw.githubusercontent.com/zachlindop/github-images/main/certifications/Software%20Engineer%20Certification.png)
 
+**Data Analytics Certificate**
+
+![Google Data Analytics Certificate](https://raw.githubusercontent.com/zachlindop/github-images/main/certifications/Data_Analytics.png)
+
 **Generative AI Professional - Intermediate**
 <br>
 <br>
